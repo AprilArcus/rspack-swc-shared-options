@@ -1,0 +1,12 @@
+{
+  "name": "rspack-swc-shared-options",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@rspack/core": "2.3.7"
+  }
+}
